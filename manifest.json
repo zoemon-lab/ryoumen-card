@@ -1,0 +1,27 @@
+{
+  "name": "リョウメンカード｜両面印刷の単語カード",
+  "short_name": "リョウメンカード",
+  "description": "「おもて：うら」を並べるだけで、両面印刷したときに表と裏がぴったり重なるようにカードを配置します（長辺とじ・短辺とじ）。1枚のカードの数、文字の大きさの自動調整、切り取り線、裏のずれ補正、半分に折って使う片面版も。単語・用語・計算・九九・年",
+  "id": "/ryoumen-card/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#db2777",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
